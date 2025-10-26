@@ -864,16 +864,30 @@ with st.sidebar:
         """, unsafe_allow_html=True)
 
 # Header institucional premium
-st.markdown(f"""
-<div class='institutional-header fade-in'>
-    <h1>🌍 Marco Normativo de Calidad del Aire</h1>
-    <p class='subtitle'>Sistema Integral de Consulta de Normativas Ambientales</p>
-    <div class='metadata'>
-        <strong>Universidad Nacional de Moquegua</strong> | 
-        Facultad de Ingeniería y Arquitectura | 
-        Prof. Dr. José Antonio Valeriano Zapana | 
-        <span style='opacity: 0.7;'>{datetime.now().strftime('%d/%m/%Y')}</span>
+col1, col2, col3 = st.columns([1,4,1])
+with col1:
+    st.image("unam.png", width=120)
+with col2:
+    st.markdown("""
+    <div style='text-align: center;'>
+        <h1 style='font-weight: 800; color: white; margin-bottom: 0.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3);'>
+            🌍 Marco Normativo de Calidad del Aire
+        </h1>
+        <p class='subtitle'>
+            Sistema Integral de Consulta de Normativas Ambientales
+        </p>
     </div>
+    """, unsafe_allow_html=True)
+with col3:
+    st.image("ambiental.png", width=120)
+
+st.markdown(f"""
+<div class='metadata' style='text-align: center; margin-top: 1rem; margin-bottom: 2rem;'>
+    <strong>Universidad Nacional de Moquegua</strong><br>
+    Carrera Profesional de Ingeniería Ambiental<br>
+    <strong>Estudiante:</strong> Saileen<br>
+    <strong>Docente:</strong> Prof. Dr. José Antonio Valeriano Zapana<br>
+    <span style='opacity: 0.7;'>{datetime.now().strftime('%d/%m/%Y')}</span>
 </div>
 """, unsafe_allow_html=True)
 
