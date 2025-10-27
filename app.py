@@ -23,11 +23,11 @@ st.markdown("""
     
     /* Variables de color corporativas */
     :root {
-        --primary-blue: #0052CC;
-        --secondary-blue: #0065FF;
-        --accent-teal: #00B8D9;
-        --dark-bg: #0A1929;
-        --card-bg: #132F4C;
+        --primary-green: #2A6F29;
+        --secondary-green: #3EAF3F;
+        --accent-green: #58D68D;
+        --dark-bg: #122112;
+        --card-bg: #1A3A1A;
         --text-primary: #E3E8EF;
         --text-secondary: #B2BAC2;
         --success: #00C853;
@@ -38,9 +38,9 @@ st.markdown("""
     /* MEJORA CRÍTICA: Componentes nativos de Streamlit más visibles */
     div[data-testid="stMarkdownContainer"] >
     div[data-testid="stAlert"] {
-        background-color: rgba(96, 165, 250, 0.3) !important;
-        border: 1px solid rgba(96, 165, 250, 0.5) !important;
-        border-left: 4px solid #60A5FA !important;
+        background-color: rgba(62, 175, 63, 0.3) !important;
+        border: 1px solid rgba(62, 175, 63, 0.5) !important;
+        border-left: 4px solid #3EAF3F !important;
     }
     
     div[data-testid="stAlert"] p,
@@ -52,7 +52,7 @@ st.markdown("""
     
     /* Background principal */
     .stApp {
-        background: linear-gradient(135deg, #0A1929 0%, #132F4C 50%, #1A3A52 100%);
+        background: linear-gradient(135deg, #122112 0%, #1A3A1A 50%, #225522 100%);
         background-attachment: fixed;
     }
     
@@ -75,7 +75,7 @@ st.markdown("""
     
     /* Sidebar profesional */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #132F4C 0%, #0A1929 100%);
+        background: linear-gradient(180deg, #1A3A1A 0%, #122112 100%);
         border-right: 1px solid rgba(255, 255, 255, 0.12);
     }
     
@@ -119,7 +119,7 @@ st.markdown("""
     
     /* Expanders - SOLUCIÓN PARA TEXTOS NEGROS */
     [data-testid="stExpander"] {
-        background: rgba(19, 47, 76, 0.6) !important;
+        background: rgba(26, 58, 26, 0.6) !important;
         border: 1px solid rgba(255, 255, 255, 0.1) !important;
         border-radius: 8px !important;
     }
@@ -147,18 +147,18 @@ st.markdown("""
     }
     
     details[open] {
-        border-color: rgba(0, 184, 217, 0.3) !important;
+        border-color: rgba(62, 175, 63, 0.3) !important;
     }
     
     /* Header institucional */
     .institutional-header {
-        background: linear-gradient(135deg, rgba(0, 82, 204, 0.95) 0%, rgba(0, 101, 255, 0.9) 100%);
+        background: linear-gradient(135deg, rgba(42, 111, 41, 0.95) 0%, rgba(62, 175, 63, 0.9) 100%);
         backdrop-filter: blur(20px) saturate(180%);
         padding: 2rem 3rem;
         border-radius: 16px;
         margin-bottom: 2rem;
         border: 1px solid rgba(255, 255, 255, 0.1);
-        box-shadow: 0 20px 60px rgba(0, 82, 204, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+        box-shadow: 0 20px 60px rgba(30, 70, 32, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
         position: relative;
         overflow: hidden;
     }
@@ -201,7 +201,7 @@ st.markdown("""
     }
     
     .breadcrumb {
-        background: rgba(19, 47, 76, 0.8);
+        background: rgba(26, 58, 26, 0.8);
         backdrop-filter: blur(10px);
         padding: 0.75rem 1.5rem;
         border-radius: 8px;
@@ -212,14 +212,14 @@ st.markdown("""
     }
     
     .breadcrumb a {
-        color: #60A5FA !important;
+        color: #58D68D !important;
         text-decoration: none;
         transition: color 0.2s;
         font-weight: 600;
     }
     
     .breadcrumb a:hover {
-        color: #00B8D9 !important;
+        color: #3EAF3F !important;
     }
     
     .breadcrumb-separator {
@@ -228,7 +228,7 @@ st.markdown("""
     }
     
     .corporate-card {
-        background: linear-gradient(135deg, rgba(19, 47, 76, 0.85) 0%, rgba(26, 58, 82, 0.75) 100%);
+        background: linear-gradient(135deg, rgba(26, 58, 26, 0.85) 0%, rgba(34, 85, 34, 0.75) 100%);
         backdrop-filter: blur(20px) saturate(180%);
         padding: 2rem;
         border-radius: 12px;
@@ -246,7 +246,7 @@ st.markdown("""
         left: 0;
         right: 0;
         height: 3px;
-        background: linear-gradient(90deg, var(--primary-blue), var(--accent-teal));
+        background: linear-gradient(90deg, var(--primary-green), var(--accent-green));
         border-radius: 12px 12px 0 0;
         opacity: 0;
         transition: opacity 0.3s;
@@ -254,8 +254,8 @@ st.markdown("""
     
     .corporate-card:hover {
         transform: translateY(-4px);
-        border-color: rgba(0, 101, 255, 0.3);
-        box-shadow: 0 16px 48px rgba(0, 82, 204, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+        border-color: rgba(42, 111, 41, 0.3);
+        box-shadow: 0 16px 48px rgba(30, 70, 32, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
     }
     
     .corporate-card:hover::before {
@@ -272,7 +272,7 @@ st.markdown("""
     
     /* Tarjetas de contaminantes - NUEVO DISEÑO */
     .pollutant-card {
-        background: linear-gradient(135deg, rgba(19, 47, 76, 0.9) 0%, rgba(26, 58, 82, 0.8) 100%);
+        background: linear-gradient(135deg, rgba(26, 58, 26, 0.9) 0%, rgba(34, 85, 34, 0.8) 100%);
         backdrop-filter: blur(15px);
         padding: 1.5rem;
         border-radius: 12px;
@@ -306,7 +306,7 @@ st.markdown("""
     
     /* Tarjetas de proceso de monitoreo - NUEVO DISEÑO */
     .process-card {
-        background: linear-gradient(135deg, rgba(19, 47, 76, 0.9) 0%, rgba(26, 58, 82, 0.8) 100%);
+        background: linear-gradient(135deg, rgba(26, 58, 26, 0.9) 0%, rgba(34, 85, 34, 0.8) 100%);
         backdrop-filter: blur(15px);
         padding: 1.5rem;
         border-radius: 12px;
@@ -358,12 +358,12 @@ st.markdown("""
     }
     
     .normative-card {
-        background: linear-gradient(135deg, rgba(19, 47, 76, 0.9) 0%, rgba(26, 58, 82, 0.85) 100%);
+        background: linear-gradient(135deg, rgba(26, 58, 26, 0.9) 0%, rgba(34, 85, 34, 0.85) 100%);
         backdrop-filter: blur(20px) saturate(180%);
         padding: 2rem;
         border-radius: 12px;
         margin: 1.5rem 0;
-        border-left: 4px solid var(--primary-blue);
+        border-left: 4px solid var(--primary-green);
         box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         position: relative;
@@ -377,14 +377,14 @@ st.markdown("""
         right: 0;
         width: 100px;
         height: 100%;
-        background: linear-gradient(90deg, transparent, rgba(0, 101, 255, 0.05));
+        background: linear-gradient(90deg, transparent, rgba(42, 111, 41, 0.05));
         pointer-events: none;
     }
     
     .normative-card:hover {
         transform: translateX(8px);
-        border-left-color: var(--accent-teal);
-        box-shadow: 0 16px 48px rgba(0, 82, 204, 0.3);
+        border-left-color: var(--accent-green);
+        box-shadow: 0 16px 48px rgba(30, 70, 32, 0.3);
     }
     
     .normative-card.vigente {
@@ -447,7 +447,7 @@ st.markdown("""
     }
     
     .status-badge.internacional {
-        background: linear-gradient(135deg, var(--accent-teal) 0%, #26C6DA 100%);
+        background: linear-gradient(135deg, var(--accent-green) 0%, #4CAF50 100%);
         color: white;
     }
     
@@ -460,7 +460,7 @@ st.markdown("""
         align-items: center;
         gap: 0.5rem;
         padding: 0.875rem 1.75rem;
-        background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+        background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
         color: #FFFFFF !important;
         text-decoration: none;
         border-radius: 8px;
@@ -468,15 +468,15 @@ st.markdown("""
         font-size: 0.95rem;
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         border: 1px solid rgba(255, 255, 255, 0.1);
-        box-shadow: 0 4px 12px rgba(0, 82, 204, 0.3);
+        box-shadow: 0 4px 12px rgba(30, 70, 32, 0.3);
         margin: 0.5rem 0.5rem 0.5rem 0;
         text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
     }
     
     .corporate-button:hover {
         transform: translateY(-2px);
-        box-shadow: 0 8px 24px rgba(0, 82, 204, 0.4);
-        background: linear-gradient(135deg, var(--secondary-blue) 0%, var(--accent-teal) 100%);
+        box-shadow: 0 8px 24px rgba(30, 70, 32, 0.4);
+        background: linear-gradient(135deg, var(--secondary-green) 0%, var(--accent-green) 100%);
         color: #FFFFFF !important;
     }
     
@@ -486,11 +486,11 @@ st.markdown("""
     }
     
     div[data-testid="stDataFrame"] > div {
-        background: rgba(19, 47, 76, 0.8) !important;
+        background: rgba(26, 58, 26, 0.8) !important;
         backdrop-filter: blur(15px);
         border-radius: 12px !important;
         overflow: hidden !important;
-        border: 1px solid rgba(0, 184, 217, 0.3) !important;
+        border: 1px solid rgba(62, 175, 63, 0.3) !important;
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3) !important;
     }
     
@@ -499,7 +499,7 @@ st.markdown("""
     }
     
     div[data-testid="stDataFrame"] thead th {
-        background: linear-gradient(135deg, #0052CC 0%, #00B8D9 100%) !important;
+        background: linear-gradient(135deg, #2A6F29 0%, #3EAF3F 100%) !important;
         color: #FFFFFF !important;
         font-weight: 700 !important;
         text-transform: uppercase !important;
@@ -517,7 +517,7 @@ st.markdown("""
     }
     
     div[data-testid="stDataFrame"] tbody tr:hover {
-        background: rgba(0, 184, 217, 0.15) !important;
+        background: rgba(62, 175, 63, 0.15) !important;
     }
     
     div[data-testid="stDataFrame"] tbody td {
@@ -530,16 +530,16 @@ st.markdown("""
     
     /* Selectores adicionales por si acaso */
     .dataframe {
-        background: rgba(19, 47, 76, 0.8) !important;
+        background: rgba(26, 58, 26, 0.8) !important;
         backdrop-filter: blur(15px);
         border-radius: 12px !important;
         overflow: hidden !important;
-        border: 1px solid rgba(0, 184, 217, 0.3) !important;
+        border: 1px solid rgba(62, 175, 63, 0.3) !important;
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3) !important;
     }
     
     .dataframe thead tr th {
-        background: linear-gradient(135deg, #0052CC 0%, #00B8D9 100%) !important;
+        background: linear-gradient(135deg, #2A6F29 0%, #3EAF3F 100%) !important;
         color: #FFFFFF !important;
         font-weight: 700 !important;
         text-transform: uppercase !important;
@@ -556,7 +556,7 @@ st.markdown("""
     }
     
     .dataframe tbody tr:hover {
-        background: rgba(0, 184, 217, 0.15) !important;
+        background: rgba(62, 175, 63, 0.15) !important;
     }
     
     .dataframe tbody tr td {
@@ -568,10 +568,10 @@ st.markdown("""
     
     .stButton > button {
         width: 100%;
-        background: linear-gradient(135deg, rgba(0, 82, 204, 0.15) 0%, rgba(0, 101, 255, 0.15) 100%);
+        background: linear-gradient(135deg, rgba(30, 70, 32, 0.15) 0%, rgba(42, 111, 41, 0.15) 100%);
         backdrop-filter: blur(10px);
         color: var(--text-primary);
-        border: 1px solid rgba(0, 101, 255, 0.3);
+        border: 1px solid rgba(42, 111, 41, 0.3);
         border-radius: 8px;
         padding: 0.75rem 1.25rem;
         font-weight: 600;
@@ -581,10 +581,10 @@ st.markdown("""
     }
     
     .stButton > button:hover {
-        background: linear-gradient(135deg, rgba(0, 82, 204, 0.3) 0%, rgba(0, 101, 255, 0.3) 100%);
-        border-color: var(--secondary-blue);
+        background: linear-gradient(135deg, rgba(30, 70, 32, 0.3) 0%, rgba(42, 111, 41, 0.3) 100%);
+        border-color: var(--secondary-green);
         transform: translateY(-2px);
-        box-shadow: 0 6px 16px rgba(0, 82, 204, 0.3);
+        box-shadow: 0 6px 16px rgba(30, 70, 32, 0.3);
     }
     
     .stButton > button:active {
@@ -593,7 +593,7 @@ st.markdown("""
     
     .stTabs [data-baseweb="tab-list"] {
         gap: 0.5rem;
-        background: rgba(19, 47, 76, 0.6);
+        background: rgba(26, 58, 26, 0.6);
         backdrop-filter: blur(10px);
         padding: 0.5rem;
         border-radius: 10px;
@@ -611,23 +611,23 @@ st.markdown("""
     }
     
     .stTabs [data-baseweb="tab"]:hover {
-        background: rgba(0, 101, 255, 0.1);
+        background: rgba(42, 111, 41, 0.1);
         color: var(--text-primary);
     }
     
     .stTabs [aria-selected="true"] {
-        background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+        background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%);
         color: white;
         border-color: rgba(255, 255, 255, 0.1);
-        box-shadow: 0 4px 12px rgba(0, 82, 204, 0.3);
+        box-shadow: 0 4px 12px rgba(30, 70, 32, 0.3);
     }
     
     [data-testid="stMetricValue"] {
         font-size: 2.5rem;
         font-weight: 800;
-        color: #60A5FA !important;
+        color: #3EAF3F !important;
         letter-spacing: -0.02em;
-        text-shadow: 0 2px 8px rgba(96, 165, 250, 0.4);
+        text-shadow: 0 2px 8px rgba(62, 175, 63, 0.4);
     }
     
     [data-testid="stMetricLabel"] {
@@ -643,7 +643,7 @@ st.markdown("""
     }
     
     .streamlit-expanderHeader {
-        background: rgba(19, 47, 76, 0.6);
+        background: rgba(26, 58, 26, 0.6);
         backdrop-filter: blur(10px);
         border-radius: 8px;
         border: 1px solid rgba(255, 255, 255, 0.06);
@@ -653,7 +653,7 @@ st.markdown("""
     
     .stSelectbox > div > div,
     .stTextInput > div > div {
-        background: rgba(19, 47, 76, 0.6);
+        background: rgba(26, 58, 26, 0.6);
         backdrop-filter: blur(10px);
         border: 1px solid rgba(255, 255, 255, 0.1);
         border-radius: 8px;
@@ -686,7 +686,7 @@ st.markdown("""
     
     .corporate-footer {
         text-align: center;
-        background: linear-gradient(135deg, rgba(19, 47, 76, 0.95) 0%, rgba(10, 25, 41, 0.98) 100%);
+        background: linear-gradient(135deg, rgba(26, 58, 26, 0.95) 0%, rgba(18, 33, 18, 0.98) 100%);
         backdrop-filter: blur(20px);
         padding: 3rem 2rem;
         border-radius: 12px;
@@ -713,16 +713,16 @@ st.markdown("""
     }
     
     ::-webkit-scrollbar-track {
-        background: rgba(19, 47, 76, 0.3);
+        background: rgba(26, 58, 26, 0.3);
     }
     
     ::-webkit-scrollbar-thumb {
-        background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+        background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
         border-radius: 5px;
     }
     
     ::-webkit-scrollbar-thumb:hover {
-        background: linear-gradient(135deg, var(--secondary-blue), var(--accent-teal));
+        background: linear-gradient(135deg, var(--secondary-green), var(--accent-green));
     }
     
     @keyframes fadeInUp {
@@ -932,10 +932,10 @@ if st.session_state.pagina == "Inicio":
     
     with col1:
         st.markdown("""
-        <div class='corporate-card fade-in'>
-            <h2>📚 Evolución del Marco Normativo Peruano</h2>
-            <p style='font-size: 1.05rem; margin-bottom: 2rem;'>
-                Recorrido histórico de las principales normativas de calidad del aire en Perú
+        <div style='background: linear-gradient(135deg, var(--primary-green) 0%, var(--secondary-green) 100%); padding: 2rem; border-radius: 12px; margin-bottom: 2rem; text-align: center;'>
+            <h2 style='color: white; font-weight: 800; font-size: 2.2rem; margin: 0;'>📚 Evolución del Marco Normativo Peruano</h2>
+            <p style='color: rgba(255, 255, 255, 0.9); font-size: 1.1rem; margin-top: 0.5rem;'>
+                Un recorrido histórico por las normativas de calidad del aire en Perú.
             </p>
         </div>
         """, unsafe_allow_html=True)
@@ -957,66 +957,83 @@ if st.session_state.pagina == "Inicio":
         ]
         
         df_timeline = pd.DataFrame(timeline_data)
+        timeline_data.sort(key=lambda x: x['año'])
         
         fig_timeline = go.Figure()
+
+        # Central line
+        fig_timeline.add_trace(go.Scatter(
+            x=[0, 0],
+            y=[min(d['año'] for d in timeline_data) - 1, max(d['año'] for d in timeline_data) + 1],
+            mode='lines',
+            line=dict(color='rgba(255, 255, 255, 0.3)', width=2),
+            showlegend=False
+        ))
+
+        positions = [-1, 1] * (len(timeline_data) // 2 + 1)
         
-        categorias = df_timeline['categoria'].unique()
         colores_cat = {
             'ECA': '#00C853',
             'LMP': '#FF6F00',
             'Protocolo': '#8E24AA',
-            'Lineamiento': '#0091EA',
+            'Lineamiento': '#3EAF3F',
             'Marco Legal': '#D32F2F'
         }
-        
-        for i, cat in enumerate(categorias):
-            df_cat = df_timeline[df_timeline['categoria'] == cat]
+
+        for i, item in enumerate(timeline_data):
+            pos = positions[i]
             
             fig_timeline.add_trace(go.Scatter(
-                x=df_cat['año'],
-                y=[i] * len(df_cat),
-                mode='markers+text',
-                name=cat,
+                x=[pos * 0.3],
+                y=[item['año']],
+                mode='markers',
                 marker=dict(
-                    size=20,
-                    color=colores_cat[cat],
+                    size=15,
+                    color=colores_cat.get(item['categoria'], '#FFFFFF'),
                     symbol='diamond',
                     line=dict(color='white', width=2)
                 ),
-                text=df_cat['categoria'],
-                textposition='top center',
-                textfont=dict(size=13, color='#FFFFFF'),
-                hovertemplate='<b>%{customdata[0]}</b><br>' +
-                              '%{customdata[1]}<br>' +
-                              '<i>Año: %{x}</i><extra></extra>',
-                customdata=df_cat[['titulo', 'descripcion']].values
+                name=item['categoria'],
+                legendgroup=item['categoria'],
+                showlegend=not any(trace.name == item['categoria'] for trace in fig_timeline.data),
+                hovertemplate=f"<b>{item['titulo']}</b><br>{item['descripcion']}<br><i>Año: {item['año']}</i><extra></extra>"
             ))
-        
+
+            fig_timeline.add_annotation(
+                x=pos * 0.35,
+                y=item['año'],
+                text=f"<b>{item['titulo']}</b><br>({item['categoria']})",
+                showarrow=False,
+                xanchor='left' if pos == 1 else 'right',
+                align='left' if pos == 1 else 'right',
+                font=dict(color='white', size=11)
+            )
+
         fig_timeline.update_layout(
-            height=450,
+            height=800,
             showlegend=True,
             plot_bgcolor='rgba(0,0,0,0)',
             paper_bgcolor='rgba(0,0,0,0)',
             font=dict(color='#FFFFFF', size=12, family='Inter'),
             xaxis=dict(
+                showgrid=False,
+                showticklabels=False,
+                zeroline=False,
+                range=[-2, 2]
+            ),
+            yaxis=dict(
                 showgrid=True,
                 gridcolor='rgba(255,255,255,0.1)',
                 title='Año',
-                dtick=2,
-                range=[1995, 2020]
-            ),
-            yaxis=dict(
-                showgrid=False,
-                showticklabels=False,
-                title=''
+                dtick=1,
             ),
             legend=dict(
                 orientation="h",
                 yanchor="bottom",
-                y=-0.2,
+                y=-0.1,
                 xanchor="center",
                 x=0.5,
-                bgcolor='rgba(19, 47, 76, 0.8)',
+                bgcolor='rgba(26, 58, 26, 0.8)',
                 bordercolor='rgba(255,255,255,0.1)',
                 borderwidth=1,
                 font=dict(color='#FFFFFF', size=11)
@@ -1024,10 +1041,6 @@ if st.session_state.pagina == "Inicio":
             hovermode='closest',
             margin=dict(l=50, r=50, t=30, b=80)
         )
-        
-        # Forzar color blanco en todos los textos
-        fig_timeline.update_traces(textfont=dict(color='#FFFFFF', size=13))
-        
         st.plotly_chart(fig_timeline, use_container_width=True)
         
         st.markdown("""
@@ -1063,9 +1076,9 @@ if st.session_state.pagina == "Inicio":
             # Card Protocolos - Expandible
             with st.expander("📖 **Protocolos** - Procedimientos de Monitoreo", expanded=False):
                 st.markdown("""
-                <div style='background: linear-gradient(135deg, rgba(142, 36, 170, 0.15), rgba(156, 39, 176, 0.05)); 
-                            padding: 1rem; border-radius: 8px; border-left: 3px solid #8E24AA;'>
-                    <h4 style='color: #8E24AA; margin-top: 0;'>📊 Protocolos Activos: 4</h4>
+                <div style='background: linear-gradient(135deg, rgba(62, 175, 63, 0.15), rgba(88, 214, 141, 0.05)); 
+                            padding: 1rem; border-radius: 8px; border-left: 3px solid #3EAF3F;'>
+                    <h4 style='color: #3EAF3F; margin-top: 0;'>📊 Protocolos Activos: 4</h4>
                     <ul style='color: var(--text-secondary); line-height: 1.8;'>
                         <li><strong>R.M. N° 026-2000</strong> - Monitoreo Industrial</li>
                         <li><strong>R.D. N° 1404-2005</strong> - Monitoreo Calidad del Aire</li>
@@ -1129,9 +1142,9 @@ if st.session_state.pagina == "Inicio":
             # Card Lineamientos - Expandible
             with st.expander("📐 **Lineamientos** - Guías Técnicas", expanded=False):
                 st.markdown("""
-                <div style='background: linear-gradient(135deg, rgba(0, 145, 234, 0.15), rgba(3, 169, 244, 0.05)); 
-                            padding: 1rem; border-radius: 8px; border-left: 3px solid #0091EA;'>
-                    <h4 style='color: #0091EA; margin-top: 0;'>📊 Lineamientos Activos: 3</h4>
+                <div style='background: linear-gradient(135deg, rgba(88, 214, 141, 0.15), rgba(165, 214, 167, 0.05)); 
+                            padding: 1rem; border-radius: 8px; border-left: 3px solid #58D68D;'>
+                    <h4 style='color: #58D68D; margin-top: 0;'>📊 Lineamientos Activos: 3</h4>
                     <ul style='color: var(--text-secondary); line-height: 1.8;'>
                         <li><strong>D.S. N° 009-2003</strong> - Niveles de Estados de Alerta</li>
                         <li><strong>R.M. N° 181-2016</strong> - Inventario de Emisiones</li>
@@ -1150,9 +1163,9 @@ if st.session_state.pagina == "Inicio":
             # Card Internacional - Expandible
             with st.expander("🌍 **Internacional** - OMS, EPA, Canadá", expanded=False):
                 st.markdown("""
-                <div style='background: linear-gradient(135deg, rgba(0, 184, 217, 0.15), rgba(0, 188, 212, 0.05)); 
-                            padding: 1rem; border-radius: 8px; border-left: 3px solid #00B8D9;'>
-                    <h4 style='color: #00B8D9; margin-top: 0;'>📊 Estándares Internacionales: 6</h4>
+                <div style='background: linear-gradient(135deg, rgba(165, 214, 167, 0.15), rgba(200, 230, 201, 0.05)); 
+                            padding: 1rem; border-radius: 8px; border-left: 3px solid #A5D6A7;'>
+                    <h4 style='color: #A5D6A7; margin-top: 0;'>📊 Estándares Internacionales: 6</h4>
                     <ul style='color: var(--text-secondary); line-height: 1.8;'>
                         <li><strong>OMS 2021</strong> - Guías Globales de Calidad del Aire</li>
                         <li><strong>EPA NAAQS</strong> - Estándares USA (Primarios y Secundarios)</li>
@@ -1241,7 +1254,7 @@ if st.session_state.pagina == "Inicio":
         name='Internacional',
         x=internacional['Entidad'],
         y=internacional['Valor'],
-        marker_color='#00B8D9',
+        marker_color='#58D68D',
         text=internacional['Valor'],
         texttemplate='%{text} μg/m³',
         textposition='outside'
